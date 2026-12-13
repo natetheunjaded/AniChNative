@@ -1,0 +1,15 @@
+{
+  "architectures": [
+    "armv7",
+    "arm64"
+  ],
+  "minimumOS": "7.0",
+  "deviceFamilies": [
+    1,
+    2
+  ],
+  "signature": "appsync",
+  "ipa": "/Users/lijia/.gemini/antigravity/scratch/AniChNative/Build/AniChNative-iOS7-AppSync.ipa",
+  "sizeBytes": 176827,
+  "sha256": "8be4d0b5a3041d65648791a0b0e358c34733470e647849f76f8a76e33a5d7ffb"
+}

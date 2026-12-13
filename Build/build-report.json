@@ -1,0 +1,15 @@
+{
+  "builtAt": "2026-12-13T18:05:23.287170+00:00",
+  "sdk": "/Volumes/data/LightNovelLab/Toolchains/iPhoneOS10.3-compat.sdk",
+  "architectures": [
+    "armv7",
+    "arm64"
+  ],
+  "minimumOS": "7.0",
+  "version": "1.1",
+  "signed": true,
+  "signing": "appsync",
+  "ipa": "/Users/lijia/.gemini/antigravity/scratch/AniChNative/Build/AniChNative-iOS7-AppSync.ipa",
+  "versionedIPA": "/Users/lijia/.gemini/antigravity/scratch/AniChNative/Build/AniChNative-1.1-iOS7-AppSync.ipa",
+  "app": "/Users/lijia/.gemini/antigravity/scratch/AniChNative/Build/Payload/AniCh.app"
+}

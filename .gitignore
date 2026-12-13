@@ -1,0 +1,10 @@
+.DS_Store
+Build/Objects/
+Build/Temp/
+Build/Cache/
+Build/Payload/
+Build/Tests/
+Build/AniCh-armv7
+Build/AniCh-arm64
+*.o
+*.ipa
